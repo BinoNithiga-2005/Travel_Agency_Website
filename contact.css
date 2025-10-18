@@ -1,0 +1,118 @@
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    margin: 10px;
+    background-color: black;
+
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: lightpink;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    padding: 20px;
+    color: white;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover {
+    font-size: 20px;
+    color: goldenrod;
+}
+
+img {
+    width: 75px;
+    height: 75px;
+    margin-left: 20px;
+}
+
+img:hover {
+    transform: scale(1.05);
+}
+
+a {
+    text-decoration: none;
+    color: black;
+}
+
+h2 {
+    margin-left: 10px;
+}
+
+.sheet h2 {
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+.sheet {
+    width: 500px;
+    background: linear-gradient(to right, silver, gray);
+    border-radius: 5px;
+    border: 2px solid black;
+    padding: 30px;
+    padding-right: 40px;
+
+}
+
+input,
+textarea {
+    display: block;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    width: 100%;
+
+}
+
+input[type="submit"] {
+    width: 150px;
+    background-color: gray;
+    border: 2px solid black;
+    margin-left: 195px;
+    border-radius: 50px;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.1);
+    color: gray;
+    background-color: black;
+    border: 2px solid gray;
+
+}
+
+@media screen and (max-width:1000px) {
+    .navbar {
+        display: block;
+    }
+
+    .navbar ul {
+        margin-top: 20px;
+        display: block;
+    }
+
+    .navbar ul li {
+        list-style: disc;
+    }
+}

@@ -1,0 +1,160 @@
+body {
+    color: white;
+}
+
+img {
+    width: 300px;
+    height: 220px;
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 80px;
+    margin: 10px;
+
+}
+
+h1 {
+    font-size: 40px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: purple;
+}
+
+.navbar ul {
+    display: flex;
+}
+
+.navbar ul li {
+    list-style: none;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    padding: 15px;
+    color: black;
+    font-size: 18px;
+    text-transform: uppercase;
+}
+
+.navbar ul li a:hover {
+    font-size: 20px;
+    color: goldenrod;
+}
+
+.image {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.image div {
+    flex-basis: 30%;
+    flex-grow: 1;
+    padding: 20px;
+    border: 8px solid lightseagreen;
+    border-radius: 40px;
+    text-align: center;
+}
+
+.image div:hover {
+    background-color: silver;
+}
+
+.image div a {
+    text-decoration: none;
+    color: black;
+}
+
+img {
+    border: 2px solid black;
+    border-radius: 5px;
+}
+
+li {
+    list-style: none;
+}
+
+.sheet h2 {
+    text-align: center;
+}
+
+.info {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+
+}
+
+.sheet {
+    width: 500px;
+    background: linear-gradient(to right, silver, gray);
+    border-radius: 5px;
+    border: 2px solid black;
+    padding: 30px;
+    padding-right: 40px;
+
+}
+
+input,
+textarea {
+    display: block;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 10px;
+    border: 2px solid black;
+    width: 100%;
+
+}
+
+input[type="submit"] {
+    width: 150px;
+    background-color: gray;
+    border: 2px solid black;
+    margin-left: 195px;
+    border-radius: 50px;
+}
+
+input[type="submit"]:hover {
+    transform: scale(1.1);
+    color: gray;
+    background-color: black;
+    border: 2px solid gray;
+
+}
+
+#whatsapp img {
+    width: 75px;
+    height: 75px;
+    border-radius: 50%;
+    border: 2px solid white;
+}
+
+#whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
+
+@media screen and (max-width:1000px) {
+    .navbar {
+        display: block;
+    }
+
+    .navbar ul {
+        margin-top: 20px;
+        display: block;
+    }
+
+    .navbar ul li {
+        list-style: disc;
+    }
+
+    #whatsapp img {
+        width: 60px;
+        height: 60px;
+    }
+
+    
+}
